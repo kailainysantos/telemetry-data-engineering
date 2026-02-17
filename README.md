@@ -1,2 +1,14 @@
-# telemetry-data-engineering
-A Data Engineering pipeline for real-time local hardware telemetry. Built with Python (psutil) for collection, RabbitMQ as a message broker for resilience, and PostgreSQL for layered storage (Medallion Architecture). Focuses on real-time monitoring and distributed systems best practices.
+# 🚀 Como Executar
+
+## 1. Requisitos
+
+- Docker e Docker Compose instalados  
+- Python 3.11 ou superior  
+
+## 2. Passo a Passo
+
+1. Clone este repositório:
+
+```bash
+git clone <url-do-repositorio>
+cd <nome-do-projeto>
